@@ -88,7 +88,7 @@ int main(int args, char** argv)
 
     string outputTreesFile = ApplicationTools::getAFilePath("output.tree.file", allParams, false, false);
 
-    if (outputTreesFile != "")
+    if (outputTreesFile != "none")
       PhylogeneticsApplicationTools::writePhyloTrees(*SPC, allParams, "output.", "", true, false, false, false, true);
 
     //////////////////////////////////////
