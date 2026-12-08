@@ -271,8 +271,6 @@ int main(int args, char** argv)
           else
             newick.writeTree(*tree, outputPath, false);
         }
-
-        delete tree;
       }
     }
     ApplicationTools::displayTaskDone();
