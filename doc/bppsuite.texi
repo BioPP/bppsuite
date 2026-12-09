@@ -68,6 +68,7 @@ Common arguments encountered in several programs.
 * Tree::                        Loading trees.
 * AlphabetIndex::               Setting biochemical properties and distances. 
 * Likelihoods::                 All modeling objects that lead to likelihood of phylogenies.
+* Distributions::               Description of many probability distributions.
 * Estimation::                  Estimating parameters by maximizing a likelihood function.
 * WritingSequences::            Writing sequences/alignments to files. 
 * WritingTrees::                Writing trees to files. 
@@ -330,6 +331,7 @@ data=LSU
 * Tree::                        Loading trees.
 * AlphabetIndex::               Setting biochemical properties and distances. 
 * Likelihoods::                 All modeling objects that lead to likelihood of phylogenies.
+* Distributions::               Description of many probability distributions.
 * Estimation::                  Estimating parameters by maximizing a likelihood function.
 * WritingSequences::            Writing sequences/alignments to files. 
 * WritingTrees::                Writing trees to files. 
@@ -685,7 +687,7 @@ whether distances should be signed or not.
 @c ------------------------------------------------------------------------------------------------------------------
 
 
-@node Likelihoods, Estimation, AlphabetIndex, Common
+@node Likelihoods, Distributions, AlphabetIndex, Common
 @section Declaring Phylo-likelihoods
 
 @menu
@@ -2794,7 +2796,7 @@ are @var{Mixture.theta1}, @var{Mixture.1_Beta.alpha},
 
 @c ------------------------------------------------------------------------------------------------------------------
 
-@node Estimation, WritingSequences, Likelihoods, Common
+@node Estimation, WritingSequences, Distributions, Common
 @section Numerical parameters estimation
 
 Some programs allow you to (re-)estimate numerical parameters, including
@@ -3391,25 +3393,25 @@ BppDist uses the same options for bootstrap analysis than the BppML program (@px
 @section BppPars: Bio++ Maximum Parsimony
  
 The BppPars program is currently quite limited and should not be used for serious phylogenetic analysis.
-It can compute parsimony scores and perform topology estimation using the same algorithm of BppML.
+It computes parsimony scores. @c and perform topology estimation using the same algorithm of BppML.
 It uses the common syntax introduced in the previous section for setting the alphabet, loading the sequences (@pxref{Sequences}) and tree (@pxref{Tree})).
 
-Specific options are:
-@table @command
+@c Specific options are:
+@c @table @command
 
-@item optimization.topology = @{boolean@}
-Tell if topology has to be estimated.
+@c @item optimization.topology = @{boolean@}
+@c Tell if topology has to be estimated.
 
-@item output.tree.file = @{@{path@}|none@}
-Where to print the output file.
+@c @item output.tree.file = @{@{path@}|none@}
+@c Where to print the output file.
 
-@item bootstrap.number = @{int>0@}
-Number of bootstrap replicates to perform.
+@c @item bootstrap.number = @{int>0@}
+@c Number of bootstrap replicates to perform.
 
-@item bootstrap.output.file = @{@{path@}|none@}
-Where to write bootstrap trees.
+@c @item bootstrap.output.file = @{@{path@}|none@}
+@c Where to write bootstrap trees.
 
-@end table
+@c @end table
 
 @c ------------------------------------------------------------------------------------------------------------------
 
